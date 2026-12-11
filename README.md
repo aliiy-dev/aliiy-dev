@@ -1,6 +1,16 @@
 # Salom! 👋
 
-Unity'da o'yinlar yarataman va ularni **ochiq kodli, bepul** qilib ulashaman. Unity o'rganayotgan yoki o'z o'yinini qilmoqchi bo'lganlar kodni bemalol o'qishi, o'zgartirishi va o'z loyihasiga asos qilib olishi mumkin.
+Men dasturchiman. **Millat Umidi University**da, *Axborot texnologiyalari va sun'iy intellekt* fakultetida **Dasturiy ta'minot muhandisligi** (Software Engineering) yo'nalishida tahsil olaman. Foydali tool'lar va loyihalarni **ochiq kodli, bepul** qilib ulashib boraman.
+
+## 🛠 Foydali tool'lar va shablonlar
+
+| Loyiha | Nima |
+| --- | --- |
+| [**Telegram Taxi Bot**](https://github.com/aliiy-dev/telegram-taxi-bot) | Shaharlararo taksi buyurtma boti (aiogram 3 + PostgreSQL) |
+| [**Excel → Kontakt**](https://github.com/aliiy-dev/excel-kontakt) | Excel'dan telefon kontaktlariga raqam qo'shuvchi Android ilova |
+| [**AI Video Studio**](https://github.com/aliiy-dev/ai-video-studio) | Bepul AI agent + OpenFilm bilan bepul video muharrir |
+| [**Hotel Website Template**](https://github.com/aliiy-dev/hotel-website-template) | Mehmonxonalar uchun bepul sayt shabloni (Next.js) — [demo](https://hotel-website-template-blush.vercel.app) |
+| [**Consulting Agency Template**](https://github.com/aliiy-dev/consulting-agency-template) | Konsalting/viza agentliklari uchun bepul sayt shabloni — [demo](https://aliiy-dev.github.io/consulting-agency-template/) |
 
 ## 🎮 Ochiq kodli o'yinlar
 
@@ -16,4 +26,4 @@ Barchasi **Unity 6** (6000.6.2f1). Kod — MIT litsenziyasi. Savol yoki taklif b
 
 ---
 
-*I make Unity games and share them as free, open-source projects for anyone learning game development. Code is MIT-licensed; READMEs are in Uzbek with English summaries.*
+*Software Engineering student at Millat Umidi University (Faculty of Information Technologies). I share useful tools, website templates and Unity games as free, open-source projects for anyone learning game development. Code is MIT-licensed; READMEs are in Uzbek with English summaries.*
